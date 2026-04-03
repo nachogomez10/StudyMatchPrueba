@@ -1,0 +1,11 @@
+{
+  "name": "studymatch",
+  "version": "1.0.0",
+  "description": "MVP - Plataforma de Grupos de Estudio",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ..",
+    "dev-backend": "cd backend && npm start",
+    "dev-frontend": "cd frontend && npm run dev",
+    "build-frontend": "cd frontend && npm run build"
+  }
+}

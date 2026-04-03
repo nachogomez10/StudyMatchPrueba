@@ -1,0 +1,59 @@
+.match-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.match-container h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.match-container > button {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 12px 30px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.match-container > button:hover:not(:disabled) {
+  background: #764ba2;
+}
+
+.matches-list {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.match-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.match-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.match-card p {
+  color: #666;
+  margin: 5px 0;
+  font-size: 0.95em;
+}
+
+.match-card strong {
+  color: #333;
+}
